@@ -1,0 +1,299 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape RATAN KUMAR JHA} \\ \vspace{1pt}
+    Mayur vihar phase 3 , Delhi \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ 9873751522 ~ \href{mailto:x@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{ratanjha2096@gmail.com}} ~ 
+    \href{https://linkedin.com/in//}{\raisebox{-0.2\height}\faLinkedin\ \underline{https://www.linkedin.com/in/imratankj/}}  ~
+    \href{https://github.com/}{\raisebox{-0.2\height}\faGithub\ \underline{https://github.com/ratankj}}
+    \vspace{-8pt}
+\end{center}
+
+%----------PROFILE SUMMARY----------
+\section{Profile Summary}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+\resumeItemListStart
+    \resumeItem{Data Analyst with approximately 3 years of experience in data extraction, analysis, and visualization to drive business insights and operational efficiency. Proficient in SQL, Python, Power BI, and Grafana, with expertise in statistical analysis, ETL, data wrangling, DAX, and Python automation.}
+    \resumeItem{Optimized SQL queries and stored procedures, reducing execution time by 15\% and enhancing performance.}
+    \resumeItem{Specialized in predictive analytics and ML, leveraging statistical models for data-driven decision-making.}
+    \resumeItem{Proficient in creating compelling, interactive dashboards using Power BI, enhancing data accessibility and
+understanding}
+\resumeItem{Experienced in GitHub, version control, and CI/CD pipelines.}
+    \resumeItem{Active technical writer on LinkedIn with 11K+ followers.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+
+%------RELEVANT COURSEWORK-------
+\section{Relevant Coursework}
+    %\resumeSubHeadingListStart
+        \begin{multicols}{4}
+            \begin{itemize}[itemsep=-5pt, parsep=3pt]
+                \item\small Data Visualization
+                \item Machine Learning
+                \item Data Analysis
+                \item Database Management
+                \item Business Impact Analysis
+                \item Requirement Gathering
+                \item Azure SQl
+        
+            \end{itemize}
+        \end{multicols}
+        \vspace*{2.0\multicolsep}
+    %\resumeSubHeadingListEnd
+
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+\textbf{Technical Skills}  
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Programming Languages}{: Python, Linux, Shell Scripting (Bash)} \\
+        \textbf{Libraries}{: Pandas, NumPy, Matplotlib, Scikit-learn, PySpark} \\
+        \textbf{Data Analysis \& Visualization Tools}{: MS Excel, Power BI, DAX, Grafana} \\
+        \textbf{Databases \& SQL}{: SQL, SQL Server, MySQL, Query Optimization, Stored Procedures} \\
+        \textbf{Server Monitoring \& Automation}{: Zabbix, Automation using Python} 
+    }}
+\end{itemize}
+
+\textbf{Soft Skills}  
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Communication}{: Client Handling, B2B \& B2C Communication} \\
+        \textbf{Collaboration}{: Team Leadership, Team Collaboration} \\
+        
+        
+    }}
+\end{itemize}
+\vspace{-15pt}
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {EDF International Networks}{July 2023 -- Present}
+      {Data Analyst}{Delhi}
+      \resumeItemListStart
+            \resumeItem{Designed and implemented 15+ interactive Power BI dashboards, streamlining data visualization and improving decision-making efficiency by 20\%.}
+            \resumeItem{Built and integrated 20+ Grafana dashboards with SQL for real-time system monitoring and performance analysis.}\resumeItem{Created SLA (Service Level Agreement) dashboards to track and analyze system performance, ensuring compliance with business objectives.}
+            \resumeItem{Conducted daily analysis of 1.8M+ smart meter consumers, identifying consumption trends.}
+            \resumeItem{Implemented and optimized Zabbix server deployment, configuring agents on Linux and Windows servers for end-to-end monitoring, and developed custom dashboards to track performance metrics and system health across 300+ servers in real-time.}
+            \resumeItem{Streamlined data workflows, cutting down manual reporting efforts and saving 30+ hours per week.}
+            \resumeItem{Collaborated with cross-functional teams to solve complex business problems and deliver data-driven solutions tailored to client needs.}
+        \resumeItemListEnd
+
+    \resumeSubheading
+      {PieSphere Global Pvt Ltd}{Nov 2022 -- July 2023}
+      {Data Analyst}{Remote}
+      \resumeItemListStart
+            \resumeItem{Conducted data analysis and created visualizations using SQL,Excel and Power BI.}
+            \resumeItem{Supported the development and implementation of machine learning models by assisting with feature engineering and model evaluation.}
+            \resumeItem{Designed and delivered customizable dashboards using Power BI, leveraging creativity and stakeholder
+communication to provide actionable insights.}
+        \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+
+
+%-----------PROJECT-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{\textbf{Zomato Delivery Prediction} | \emph{Python, Scikit-learn, Flask}}{}
+\resumeItemListStart
+    \resumeItem{Developed an ML model to predict delivery times with 84\% accuracy.}
+    \resumeItem{Integrated a web application using Flask for real-time predictions.}
+    \resumeItem{\textbf{GitHub:} \href{https://github.com/ratankj/Zomato_delivery_project?tab=readme-ov-file}{\textcolor{blue}{View Project}}}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+        {Lovely Professional University}{June 2022 -- June 2025}
+        {Master of Computer Applications (MCA)}{Online Mode}
+    
+    \resumeSubheading
+        {Galgotias University}{June 2013 -- July 2016}
+        {Bachelor of Journalism \& Mass Communication}{Regular}
+\resumeSubHeadingListEnd
+
+
+
+
+
+
+
+
+%-----------Certification---------------
+
+
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{MS Certified}{: Power BI Data Analyst Associate (PL-300)  \href{https://learn.microsoft.com/en-us/users/imratankj/credentials/116cf90a2759b35d?ref=https%3A%2F%2Fwww.linkedin.com%2F}{\textcolor{blue}{View Credential}}}  \\
+        \textbf{MITx - ML with Python}{: From Linear Models to Deep Learning (edX) \href{https://courses.edx.org/certificates/2311856cb5a34e2a903f2c41a2a6a18e}{\textcolor{blue}{View Credential}}}}  \\
+        \textbf{Python for Data Science Training}{: Intellipaat}  \\
+        \textbf{SQL for Data Science Training}{: Intellipaat}  \\
+        \textbf{Power BI Training}{: Intellipaat}  \\
+        \textbf{SQL Advanced \& Intermediate}{: HackerRank} 
+ \href{https://www.hackerrank.com/certificates/82e400291991}{\textcolor{blue}{View Credential}}
+ } 
+    }}
+\end{itemize}
+\vspace{-16pt}
+
+
+%-----------Achievements---------------
+
+\section{Achievements}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{Promotion}{: Promoted from a third-party payroll employee to a full-time EDF employee within 12 months, demonstrating strong performance and value.} \\
+        \textbf{AEL Employee}{: Above expected level employee from continuous last 2 year.} \\
+        \textbf{Process Automation}{: Automated repetitive tasks using Python, saving over 30 hours weekly.} \\
+        \textbf{System Optimization}{: Automated meter importation system, achieving 100\% accuracy in tracking both refurbished and new meters.} \\
+        
+        \textbf{Server Monitoring}{: Led the deployment of Zabbix for server monitoring, ensuring 99.9\% system uptime and timely issue resolution.}
+    }}
+\end{itemize}
+\vspace{-16pt}
+
+
+
+\end{document}
